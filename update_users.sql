@@ -1,0 +1,1 @@
+ALTER TABLE Users ADD COLUMN email varchar(255) NOT NULL UNIQUE AFTER user_name; 

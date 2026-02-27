@@ -1,0 +1,308 @@
+.toast {
+  display: none;
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background-color: #6c9de2;
+  border-color: #92b1db;
+  color: #eaeaef;
+  padding: .75rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: .25rem;
+}
+
+.toast.show {
+  display: block;
+}
+/* Общие стили */
+.align-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-group-vertical {
+  width: 100%;
+}
+
+/* Стили для группы кнопок */
+.btn-group {
+  display: flex;
+  gap: 10px; /* Увеличили отступ между кнопками */
+  justify-content: center; /* Центрирует кнопки внутри группы */
+  max-width: 400px; /* Увеличшили максимальную ширину группы кнопок */
+}
+
+.btn-group button {
+  flex: 0 0 auto; /* Каждая кнопка занимает минимальное пространство */
+  min-width: 80px; /* Минимальная ширина кнопки */
+  height: 40px; /* Фиксированная высота для консистентности */
+}
+
+/* Стили для контейнера альбома */
+.album-container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Стили для кнопок сортировки и выбора жанра */
+.btn-gradient-primary {
+  background-image: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  border-radius: 25px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-gradient-primary:hover,
+.btn-gradient-primary:focus {
+  background-image: linear-gradient(135deg, #2575fc, #6a11cb);
+  color: white;
+  outline: none;
+  box-shadow: 0 0 10px rgba(102, 17, 203, 0.3);
+}
+
+.btn-gradient-primary:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Стили для селектора жанров */
+.form-select {
+  background-image: linear-gradient(135deg, #2575fc, #6a11cb);
+  color: white;
+  border-radius: 25px;
+  padding: 10px 20px; /* Увеличиваем отступы для большей заметности */
+  font-size: 16px; /* Увеличиваем размер шрифта */
+  font-weight: bold;
+  letter-spacing: 0.4px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid #5d28cf; /* Добавляем белую обводку */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Добавляем тень для глубины */
+}
+
+
+.form-select:hover,
+.form-select:focus {
+  outline: none;
+  box-shadow: 0 0 10px rgba(102, 17, 203, 0.3);
+}
+
+/* Стили для опций селектора */
+.form-select option {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+/* Стили для контейнера с альбомами */
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.album-item {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.album-item img {
+  width: 100%;
+  height: auto;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.album-item .album-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.album-item h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #333333;
+}
+
+.album-item p {
+  font-size: 13px;
+  color: #666666;
+}
+
+/* Стили для группы кнопок сортировки по цене */
+.sort-price-container{
+  background-color: #ffffff;
+  padding: 10px;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.sort-price-container button {
+  flex: 0 0 auto; /* Каждая кнопка занимает минимальное пространство */
+  gap: 5px; /* Отступ между кнопками */
+}
+
+.sort-price-btn
+ {
+  background-image: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  border-radius: 25px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sort-price-btn:hover,
+.sort-price-btn:focus,
+.btn btn-warning {
+  background-image: linear-gradient(135deg, #2575fc, #6a11cb);
+  color: white;
+  outline: none;
+  box-shadow: 0 0 10px rgba(102, 17, 203, 0.3);
+}
+
+.sort-price-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.sort-price-btn span {
+  font-size: 14px;
+  font-weight: bold;
+}
+.btn-warning {
+    font-family: 'Montserrat', sans-serif;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    background-image: linear-gradient(135deg, #2575fc, #6a11cb);
+    color: white;
+}
+
+.btn-warning:hover,
+.btn-warning:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(102, 17, 203, 0.3);
+    animation: gradientFade 0.3s ease forwards;
+}
+
+
+
+.rating-area {
+	overflow: hidden;
+	width: 265px;
+	margin: -5 left;
+}
+.rating-area:not(:checked) > input {
+	display: none;
+}
+.rating-area:not(:checked) > label {
+	float: right;
+	width: 42px;
+	padding: 0;
+	cursor: pointer;
+	font-size: 32px;
+	line-height: 32px;
+	color: lightgrey;
+	text-shadow: 1px 1px #bbb;
+}
+.rating-area:not(:checked) > label:before {
+	content: '★';
+}
+.rating-area > input:checked ~ label {
+	color: gold;
+	text-shadow: 1px 1px #c60;
+}
+.rating-area:not(:checked) > label:hover,
+.rating-area:not(:checked) > label:hover ~ label {
+	color: gold;
+}
+.rating-area > input:checked + label:hover,
+.rating-area > input:checked + label:hover ~ label,
+.rating-area > input:checked ~ label:hover,
+.rating-area > input:checked ~ label:hover ~ label,
+.rating-area > label:hover ~ input:checked ~ label {
+	color: gold;
+	text-shadow: 1px 1px goldenrod;
+}
+.rate-area > label:active {
+	position: relative;
+}
+/* Для текста стиль */
+.card-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%; /* Устанавливает высоту блока равной высоте родительского элемента */
+}
+
+.average-rating {
+  padding: 5px 10px;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-weight: bold;
+  margin-top: 10px; /* Отступ сверху для размещения под текстом */
+  text-align: center;
+}
+
+.card-text br {
+  display: block;
+  margin: 0.25em 0;
+  padding: 5px 10px;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-weight: bold;
+}
+
+.rating-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 10px;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-weight: bold;
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+
+@keyframes gradientFade {
+    to { background-position: 100% 100%; }
+}
+

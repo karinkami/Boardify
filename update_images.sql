@@ -1,0 +1,12 @@
+UPDATE Bord_Games SET image_path = 'source/img/gameImg/0.webp' WHERE id = 1;
+UPDATE Bord_Games SET image_path = 'source/img/gameImg/1.webp' WHERE id = 2;
+UPDATE Bord_Games SET image_path = 'source/img/gameImg/2.webp' WHERE id = 3;
+UPDATE Bord_Games SET image_path = 'source/img/gameImg/3.webp' WHERE id = 4;
+UPDATE Bord_Games SET image_path = 'source/img/gameImg/4.webp' WHERE id = 5;
+UPDATE Bord_Games SET image_path = 'source/img/gameImg/5.webp' WHERE id = 6;
+UPDATE Bord_Games SET image_path = 'source/img/gameImg/6.webp' WHERE id = 7;
+UPDATE Bord_Games SET image_path = 'source/img/gameImg/7.webp' WHERE id = 8;
+UPDATE Bord_Games SET image_path = 'source/img/gameImg/8.webp' WHERE id = 9;
+UPDATE Bord_Games SET image_path = 'source/img/gameImg/9.webp' WHERE id = 10;
+UPDATE Bord_Games SET image_path = 'source/img/gameImg/10.webp' WHERE id = 11;
+UPDATE Bord_Games SET image_path = 'source/img/gameImg/11.webp' WHERE id = 12; 

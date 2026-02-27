@@ -1,0 +1,34 @@
+footer {
+    background-color: #8eb2de;
+    margin-top: auto;
+    margin-top: auto;
+    background-image: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+    color: white;
+    padding: 20px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.recform {
+    flex-grow: 1;
+}
+
+.nav-link {
+    color: white !important;
+}
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+  }
