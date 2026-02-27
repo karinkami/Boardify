@@ -10,11 +10,6 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
 
-[![GitHub stars](https://img.shields.io/github/stars/username/boardify?style=social)](https://github.com/username/boardify/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/username/boardify?style=social)](https://github.com/username/boardify/network/members)
-[![GitHub watchers](https://img.shields.io/github/watchers/username/boardify?style=social)](https://github.com/username/boardify/watchers)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-
 ---
 
 ## 📋 Содержание
